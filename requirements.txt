@@ -1,0 +1,5 @@
+# Core dependencies for the PhysURDF-Gen demo repository.
+# These are intentionally minimal -- every demo runs on CPU in seconds.
+numpy>=1.22
+torch>=1.12
+matplotlib>=3.5
