@@ -1,5 +1,8 @@
 # PhysURDF-Gen
 
+[![DOI](https://zenodo.org/badge/1241594083.svg)](https://doi.org/10.5281/zenodo.20259221)
+
+
 Reference implementation of the core algorithmic components of the paper
 **"Reconstructing physically consistent articulated digital twins from
 visual observations through hierarchical kinematic reasoning"**.
@@ -101,7 +104,7 @@ The code runs on Python 3.8+ on Linux / macOS / Windows. Only three
 dependencies are required.
 
 ```bash
-git clone https://github.com/<USERNAME>/PhysURDF-Gen.git
+git clone https://github.com/ahuzy/PhysURDF-Gen.git
 cd PhysURDF-Gen
 pip install -r requirements.txt
 ```
@@ -218,8 +221,17 @@ full text.
 
 ## Citation
 
-If this code or the underlying paper is useful for your work, please
-cite the paper. A BibTeX entry will be added here once the paper has
-been assigned a DOI.
+If this code is useful for your work, please cite it using the following BibTeX entry:
+
+```bibtex
+@software{PhysURDF_Gen,
+  author       = {ahuzy},
+  title        = {PhysURDF-Gen},
+  year         = {2026},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.20259221},
+  url          = {[https://doi.org/10.5281/zenodo.20259221](https://doi.org/10.5281/zenodo.20259221)}
+}
+```
 
 
