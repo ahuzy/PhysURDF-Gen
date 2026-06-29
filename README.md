@@ -98,15 +98,12 @@ PhysURDF-Gen/
 ## Requirements
 
 - **Python 3.8+**, on Linux / macOS / Windows.
-- Three standard scientific-Python packages, pinned in
-  `requirements.txt`: **NumPy**, **SciPy**, and **Matplotlib**.
+- Three packages, pinned in `requirements.txt`:
+  **NumPy** (`>=1.22`), **PyTorch** (`>=1.12`), and **Matplotlib**
+  (`>=3.5`).
 
-> Please verify this list against the actual contents of your
-> `requirements.txt` and adjust the package names/versions if they
-> differ.
-
-No GPU, CUDA toolkit, PyBullet, ShapeLLM checkpoint, or
-PartNet-Mobility download is needed.
+PyTorch is used on the CPU only — no GPU, CUDA toolkit, PyBullet,
+ShapeLLM checkpoint, or PartNet-Mobility download is needed.
 
 ## Installation
 
