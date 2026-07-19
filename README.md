@@ -268,11 +268,13 @@ archive.
 **Software archive (Zenodo):**
 
 ```bibtex
-@software{PhysURDF_Gen,
-  author    = {ahuzy},
-  title     = {PhysURDF-Gen},
+@software{wu2026physurdfgen_code,
+  author    = {Wu, Kunheng},
+  title     = {PhysURDF-Gen: Reference implementation of physically
+               consistent articulated digital twin reconstruction},
   year      = {2026},
   publisher = {Zenodo},
+  version   = {v1.0.3},
   doi       = {10.5281/zenodo.20259221},
   url       = {https://doi.org/10.5281/zenodo.20259221}
 }
